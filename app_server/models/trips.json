@@ -1,0 +1,16 @@
+[
+  {
+    "code": "BEACH01",
+    "name": "Maldives Getaway",
+    "length": "7 nights",
+    "price": "$2,499",
+    "start": "2025-06-15"
+  },
+  {
+    "code": "SKI22",
+    "name": "Swiss Alps Adventure",
+    "length": "5 nights",
+    "price": "$1,899",
+    "start": "2025-12-10"
+  }
+]

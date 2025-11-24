@@ -1,0 +1,18 @@
+<h2>Available Trips</h2>
+<p>Select from our current Travlr Getaways packages.</p>
+
+{{#if trips}}
+<ul class="trip-list">
+    {{#each trips}}
+    <li class="trip-item">
+        <h3>{{name}}</h3>
+        <p><strong>Length:</strong> {{length}}</p>
+        <p><strong>Price:</strong> {{price}}</p>
+        <p><strong>Start Date:</strong> {{start}}</p>
+        <p><strong>Code:</strong> {{code}}</p>
+    </li>
+    {{/each}}
+</ul>
+{{else}}
+<p>No trips available at this time.</p>
+{{/if}}
