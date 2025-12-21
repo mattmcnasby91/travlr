@@ -1,0 +1,20 @@
+<div class="card h-100">
+  <img
+    class="card-img-top"
+    [src]="'http://localhost:3000/images/' + trip.image"
+    (error)="$any($event.target).src='http://localhost:3000/images/reef1.jpg'"
+    alt="{{ trip.name }}"
+  />
+
+  <div class="card-body">
+    <h5 class="card-title">{{ trip.name }}</h5>
+    <p class="card-text">{{ trip.description }}</p>
+
+    <ul class="list-unstyled mb-0">
+      <li><strong>Code:</strong> {{ trip.code }}</li>
+      <li><strong>Length:</strong> {{ trip.length }} days</li>
+      <li><strong>Resort:</strong> {{ trip.resort }}</li>
+      <li><strong>Price:</strong> {{ trip.perPerson | currency }}</li>
+    </ul>
+  </div>
+</div>

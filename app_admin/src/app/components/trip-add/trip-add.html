@@ -1,0 +1,71 @@
+<h2>Add Trip</h2>
+
+<form (ngSubmit)="onSubmit()" #tripForm="ngForm">
+
+  <input
+    class="form-control mb-2"
+    placeholder="Code"
+    name="code"
+    [(ngModel)]="trip.code"
+    required
+  >
+
+  <input
+    class="form-control mb-2"
+    placeholder="Name"
+    name="name"
+    [(ngModel)]="trip.name"
+    required
+  >
+
+  <input
+    class="form-control mb-2"
+    placeholder="Length (days)"
+    name="length"
+    [(ngModel)]="trip.length"
+    required
+  >
+
+  <input
+    class="form-control mb-2"
+    type="date"
+    name="start"
+    [(ngModel)]="trip.start"
+    required
+  >
+
+  <input
+    class="form-control mb-2"
+    placeholder="Resort"
+    name="resort"
+    [(ngModel)]="trip.resort"
+  >
+
+  <input
+    class="form-control mb-2"
+    type="number"
+    placeholder="Price per person"
+    name="perPerson"
+    [(ngModel)]="trip.perPerson"
+    required
+  >
+
+  <input
+    class="form-control mb-2"
+    placeholder="Image URL"
+    name="image"
+    [(ngModel)]="trip.image"
+  >
+
+  <textarea
+    class="form-control mb-3"
+    placeholder="Description"
+    name="description"
+    [(ngModel)]="trip.description"
+  ></textarea>
+
+  <button class="btn btn-success" type="submit">
+    Add Trip
+  </button>
+
+</form>

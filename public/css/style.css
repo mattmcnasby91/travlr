@@ -543,3 +543,32 @@ hr {
 #connect a.googleplus:hover {
 	background-position: 0 -197px;
 }
+
+/* ---------- Trip List (User Travel Page) ---------- */
+.trip-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.trip-item {
+	margin-bottom: 20px;
+	padding-bottom: 20px;
+	border-bottom: 1px dotted #9c8964;
+}
+
+	.trip-item img {
+		width: 250px;
+		height: 160px;
+		object-fit: cover;
+		border: 1px solid #2c9688;
+		margin-bottom: 10px;
+		display: block;
+	}
+/* Safety constraint if the ID selector fails */
+#sites img, .trip-list img {
+	max-width: 200px !important;
+	height: auto !important;
+	float: left;
+	margin-right: 20px;
+}

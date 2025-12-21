@@ -1,37 +1,49 @@
-const trips = require('../models/trips.json');
+const request = require('request');
+const apiOptions = {
+    server: 'http://localhost:3000'
+};
 
-const baseNav = [
-    { href: '/', text: 'Home' },
-    { href: '/travel', text: 'Travel' },
-    { href: '/rooms', text: 'Rooms' },
-    { href: '/meals', text: 'Meals' },
-    { href: '/news', text: 'News' },
-    { href: '/about', text: 'About' },
-    { href: '/contact', text: 'Contact' },
-];
-
-const page = (view, title) => (req, res) =>
-    res.render(view, {
-        title,
-        nav: baseNav,
-        year: new Date().getFullYear(),
-    });
-
-const home = page('index', 'Travlr Getaways');
-
-const travel = (req, res) => {
+/* GET travel view */
+const renderTravelPage = (req, res, responseBody) => {
     res.render('travel', {
-        title: 'Travel – Travlr Getaways',
-        nav: baseNav,
-        year: new Date().getFullYear(),
-        trips
+        title: 'Travlr Getaways - Travel',
+        trips: responseBody
     });
 };
 
-const rooms = page('rooms', 'Rooms – Travlr Getaways');
-const meals = page('meals', 'Meals – Travlr Getaways');
-const news = page('news', 'News – Travlr Getaways');
-const about = page('about', 'About – Travlr Getaways');
-const contact = page('contact', 'Contact – Travlr Getaways');
+/* GET travel list */
+const travel = (req, res) => {
+    const path = '/api/trips';
+    const requestOptions = {
+        url: `${apiOptions.server}${path}`,
+        method: 'GET',
+        json: {},
+    };
 
-module.exports = { home, travel, rooms, meals, news, about, contact };
+    console.log(">> Express Controller: Requesting data from API...");
+
+    request(requestOptions, (err, { statusCode }, body) => {
+        if (err) {
+            console.error(err);
+        }
+        renderTravelPage(req, res, body);
+    });
+};
+
+/* GET other pages */
+const home = (req, res) => res.render('index', { title: 'Home' });
+const rooms = (req, res) => res.render('rooms', { title: 'Rooms' });
+const meals = (req, res) => res.render('meals', { title: 'Meals' });
+const news = (req, res) => res.render('news', { title: 'News' });
+const about = (req, res) => res.render('about', { title: 'About' });
+const contact = (req, res) => res.render('contact', { title: 'Contact' });
+
+module.exports = {
+    travel,
+    home,
+    rooms,
+    meals,
+    news,
+    about,
+    contact
+};

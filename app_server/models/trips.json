@@ -2,15 +2,101 @@
   {
     "code": "BEACH01",
     "name": "Maldives Getaway",
-    "length": "7 nights",
-    "price": "$2,499",
-    "start": "2025-06-15"
+    "length": 7,
+    "start": "2025-06-15T00:00:00.000Z",
+    "resort": "Coral Reef Resort",
+    "perPerson": 2499,
+    "image": "reef1.jpg",
+    "description": "Relax with an all-inclusive stay at a luxury Maldives resort with white sand beaches and snorkeling."
   },
   {
     "code": "SKI22",
     "name": "Swiss Alps Adventure",
-    "length": "5 nights",
-    "price": "$1,899",
-    "start": "2025-12-10"
+    "length": 5,
+    "start": "2025-12-10T00:00:00.000Z",
+    "resort": "Alpine Lodge",
+    "perPerson": 1899,
+    "image": "suite.jpg",
+    "description": "Hit the slopes in the Swiss Alps with daily lift tickets, breakfast, and cozy chalet lodging."
+  },
+  {
+    "code": "CITY99",
+    "name": "New York City Escape",
+    "length": 4,
+    "start": "2026-04-15T00:00:00.000Z",
+    "resort": "Manhattan Boutique Hotel",
+    "perPerson": 1599,
+    "image": "first-class.jpg",
+    "description": "Explore New York City with guided tours, luxury accommodations, and iconic attractions."
+  },
+  {
+    "code": "CITY88",
+    "name": "Chicago Weekend Getaway",
+    "length": 3,
+    "start": "2026-05-20T00:00:00.000Z",
+    "resort": "Lakeshore Grand Hotel",
+    "perPerson": 1299,
+    "image": "deluxe.jpg",
+    "description": "Enjoy a three-day escape to Chicago featuring lakeside views and luxury accommodations."
+  },
+  {
+    "code": "SECURE03",
+    "name": "Rome City Explorer",
+    "length": 6,
+    "start": "2026-04-15T00:00:00.000Z",
+    "resort": "Hotel Colosseum View",
+    "perPerson": 2199,
+    "image": "rome.jpg",
+    "description": "Discover ancient Rome with guided tours and luxury accommodations near historic landmarks."
+  },
+  {
+    "code": "FAIL01",
+    "name": "Unauthorized Trip",
+    "length": 2,
+    "start": "2026-06-01T00:00:00.000Z",
+    "resort": "Nowhere",
+    "perPerson": 999,
+    "image": "fallback.jpg",
+    "description": "This entry tests the fallback image logic."
+  },
+  {
+    "code": "TEST99",
+    "name": "Post Works Trip",
+    "length": 2,
+    "start": "2026-08-01T00:00:00.000Z",
+    "resort": "Postman Resort",
+    "perPerson": 888,
+    "image": "reef1.jpg",
+    "description": "POST route verified."
+  },
+  {
+    "code": "RAND42",
+    "name": "Barcelona Coastal Escape",
+    "length": 5,
+    "start": "2026-09-12T00:00:00.000Z",
+    "resort": "Mediterranean Seaview Hotel",
+    "perPerson": 1799,
+    "image": "barcelona.jpg",
+    "description": "Enjoy five days on the Barcelona coast with guided city tours and beach relaxation."
+  },
+  {
+    "code": "TEST02",
+    "name": "Postman Test Trip",
+    "length": 5,
+    "start": "2025-08-15T00:00:00.000Z",
+    "resort": "Postman Resort",
+    "perPerson": 1299,
+    "image": "fallback.jpg",
+    "description": "POST re-test after schema fix."
+  },
+  {
+    "code": "OUT31",
+    "name": "Outpost 31 Research Expedition",
+    "length": 6,
+    "start": "2026-01-15T00:00:00.000Z",
+    "resort": "US Research Outpost 31",
+    "perPerson": 8999,
+    "image": "research-station.jpg",
+    "description": "Deep-ice research expedition with remote outpost living and extreme-weather conditions."
   }
 ]
